@@ -1,14 +1,88 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Habitly</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitly - Habit Tracker</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <header>
+        <h1>HABITLY 🌱</h1>
+        <p>Wednesday, 16 December 2026</p>
+    </header>
 
-    <h1>Welcome to Habitly!</h1>
-    <h2>Created by Priya Yadav</h2>
-    <p>My CodGen Frontend Internship Project.</p>
+    <main>
+        <section class="stats-container">
+            <h2>Your Progress</h2>
 
+            <div class="stats-cards">
+                <div class="stats-card">
+                    <h3>3/5</h3>
+                    <p>Done today</p>
+                </div>
+
+                <div class="stats-card">
+                    <h3>12</h3>
+                    <p>Best Streak</p>
+                </div>
+
+                <div class="stats-card">
+                    <h3>78%</h3>
+                    <p>This week</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="habit-container">
+            <h2>My Habits</h2>
+
+            <div class="habit-cards">
+                <div class="habit-card">
+                    <h3>Drink Water 💧</h3>
+                    <p>5-day streak</p>
+                    <button>Complete</button>
+                </div>
+
+                <div class="habit-card">
+                    <h3>Read Books 📚</h3>
+                    <p>3-day streak</p>
+                    <button>Complete</button>
+                </div>
+
+                <div class="habit-card">
+                    <h3>Exercise 🏃</h3>
+                    <p>2-day streak</p>
+                    <button>Complete</button>
+                </div>
+
+                <div class="habit-card">
+                    <h3>Meditation 🧘</h3>
+                    <p>4-day streak</p>
+                    <button>Complete</button>
+                </div>
+
+                <div class="habit-card">
+                    <h3>Journaling ✍️</h3>
+                    <p>1-day streak</p>
+                    <button>Complete</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with the CodGen Frontend Internship | codgen.in</p>
+    </footer>
 </body>
+
 </html>
