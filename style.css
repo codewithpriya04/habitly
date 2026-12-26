@@ -1,5 +1,8 @@
 
-/* 1. Reusable colours and spacing */
+/* =================================
+   1. ROOT VARIABLES
+================================= */
+
 :root {
     --primary-color: #0B1F3A;
     --secondary-color: #14B8A6;
@@ -11,7 +14,15 @@
     --spacing-large: 24px;
 }
 
-/* 2. Whole page */
+
+/* =================================
+   2. WHOLE PAGE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--background-color);
     font-family: 'Inter', Arial, sans-serif;
@@ -20,7 +31,11 @@ body {
     color: var(--primary-color);
 }
 
-/* 3. Header */
+
+/* =================================
+   3. HEADER
+================================= */
+
 header {
     text-align: center;
     margin-bottom: var(--spacing-large);
@@ -28,9 +43,45 @@ header {
 
 header h1 {
     color: var(--primary-color);
+    font-size: 32px;
 }
 
-/* 4. Progress section */
+header p {
+    color: #64748B;
+}
+
+
+/* =================================
+   4. DAILY QUOTE
+================================= */
+
+.quote-card {
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--spacing-large);
+    border-radius: 12px;
+    margin-bottom: var(--spacing-large);
+    text-align: center;
+}
+
+.quote-card h2 {
+    color: var(--secondary-color);
+}
+
+#quote-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#quote-author {
+    color: var(--secondary-color);
+}
+
+
+/* =================================
+   5. PROGRESS SECTION
+================================= */
+
 .stats-container {
     background-color: var(--card-color);
     padding: var(--spacing-large);
@@ -44,7 +95,11 @@ header h1 {
     justify-content: center;
 }
 
-/* 5. Progress cards */
+
+/* =================================
+   6. PROGRESS CARD
+================================= */
+
 .stats-card {
     background-color: var(--background-color);
     padding: var(--spacing-medium);
@@ -54,10 +109,118 @@ header h1 {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-/* 6. Habit section */
+.stats-card h3 {
+    font-size: 28px;
+    color: var(--secondary-color);
+}
+
+
+/* =================================
+   7. HABIT SECTION
+================================= */
+
 .habit-container {
     padding: var(--spacing-large);
 }
+
+
+/* =================================
+   8. ADD HABIT FORM
+================================= */
+
+#habit-form {
+    background-color: white;
+    padding: var(--spacing-large);
+    border-radius: 12px;
+    margin-bottom: var(--spacing-large);
+}
+
+#habit-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+#habit-input:focus {
+    outline: 2px solid var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+
+/* =================================
+   9. EMOJI PICKER
+================================= */
+
+.emoji-picker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.emoji-btn {
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    padding: 8px;
+    font-size: 18px;
+}
+
+.emoji-btn.selected {
+    background-color: var(--secondary-color);
+    outline: 2px solid var(--primary-color);
+}
+
+
+/* =================================
+   10. BUTTONS
+================================= */
+
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--primary-color);
+}
+
+button:focus-visible {
+    outline: 3px solid #0B1F3A;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =================================
+   11. FORM MESSAGE
+================================= */
+
+#form-message {
+    color: #DC2626;
+    font-size: 14px;
+    margin-bottom: 0;
+    min-height: 18px;
+}
+
+
+/* =================================
+   12. HABIT CARDS
+================================= */
 
 .habit-cards {
     display: grid;
@@ -70,49 +233,112 @@ header h1 {
     padding: var(--spacing-large);
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    transition: box-shadow 0.3s ease;
+    transition: 0.3s ease;
 }
 
 .habit-card:hover {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* 7. Habit headings */
 .habit-card h3 {
     color: var(--primary-color);
+    overflow-wrap: anywhere;
 }
 
-/* 8. Buttons */
-button {
-    background-color: var(--secondary-color);
-    color: var(--card-color);
-    border: none;
-    padding: var(--spacing-small) var(--spacing-medium);
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+.habit-card.completed {
+    border: 2px solid var(--secondary-color);
+    background-color: #F0FDFA;
 }
 
-button:hover {
+
+/* =================================
+   13. COMPLETE BUTTON
+================================= */
+
+.complete-btn {
+    margin-top: 10px;
+}
+
+.complete-btn.done {
     background-color: var(--primary-color);
 }
 
-/* 9. Footer */
+
+/* =================================
+   14. DELETE BUTTON
+================================= */
+
+.delete-btn {
+    background-color: #DC2626;
+    margin-left: 5px;
+}
+
+.delete-btn:hover {
+    background-color: #991B1B;
+}
+
+
+/* =================================
+   15. UNDO DELETE BUTTON
+================================= */
+
+#undo-btn {
+    background-color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+#undo-btn:hover {
+    background-color: var(--secondary-color);
+}
+
+
+/* =================================
+   16. EMPTY MESSAGE
+================================= */
+
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    color: #64748B;
+}
+
+
+/* =================================
+   17. FOOTER
+================================= */
+
 footer {
     text-align: center;
     color: var(--primary-color);
     padding: var(--spacing-large);
 }
 
-/* 10. Tablet layout */
+
+/* =================================
+   18. TABLET RESPONSIVE
+================================= */
+
 @media (max-width: 900px) {
+
     .habit-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
 
-/* 11. Phone layout */
+
+/* =================================
+   19. MOBILE RESPONSIVE
+================================= */
+
 @media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
     .stats-cards {
         flex-direction: column;
     }
@@ -125,4 +351,13 @@ footer {
     .habit-container {
         padding: var(--spacing-medium);
     }
+
+    #habit-form {
+        padding: var(--spacing-medium);
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
 }
